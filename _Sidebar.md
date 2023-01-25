@@ -1,4 +1,4 @@
-[課程首頁](https://github.com/OmniXRI/NTUST_EdgeAI_2023/wiki)
+[NTUST Edge AI 2023課程首頁](https://github.com/OmniXRI/NTUST_EdgeAI_2023/wiki)
 * [第1章 人工智慧簡介](https://github.com/OmniXRI/NTUST_EdgeAI_2023/wiki/Ch01_Introduction)
 * [第2章 邊緣運算硬體](https://github.com/OmniXRI/NTUST_EdgeAI_2023/wiki/Ch02_Hardware)
 * [第3章 資料集建置與標註](https://github.com/OmniXRI/NTUST_EdgeAI_2023/wiki/Ch03_Data_Annotation)
