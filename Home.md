@@ -1,1 +1,1 @@
-# NTUST Edge AI 2023
+# NTUST Edge AI 2023 人工智慧與邊緣運算實務 課程首頁
