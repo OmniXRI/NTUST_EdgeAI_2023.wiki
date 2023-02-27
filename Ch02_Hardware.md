@@ -16,6 +16,7 @@
 ### 2.2.5 ASIC
 ### 2.2.6 其它類型
 延伸閱讀
+* [【vMaker Edge AI專欄 #03 】 AI晶片發展歷史及最新趨勢](https://hackmd.io/@OmniXRI-Jack/vMaker_EdgeAI_03_AIChip)
 * [MCU攜手NPU讓tinyML邁向新里程碑](https://omnixri.blogspot.com/2022/10/mcunputinyml.html)
 
 ## 2.3 開發板類型
