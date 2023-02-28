@@ -10,11 +10,18 @@
 
 ## 2.2 加速運算晶片
 ### 2.2.1 CPU 
-### 2.2.2 GPU
-### 2.2.3 FPGA
-### 2.2.4 NPU
-### 2.2.5 ASIC
-### 2.2.6 其它類型
+### 2.2.2 DSP
+### 2.2.3 GPU
+### 2.2.4 FPGA
+### 2.2.5 NPU
+### 2.2.6 ASIC
+### 2.2.7 其它類型
+* 系統級晶片(SoC)
+* 類腦晶片(Neuromorphic)
+* 光子晶片
+* 記憶體內計算(In-Memory Computing, Computing in Memory)
+* 可重構晶片(Coarse Grain Reconfigurable Architecture)
+
 延伸閱讀
 * [【vMaker Edge AI專欄 #03 】 AI晶片發展歷史及最新趨勢](https://hackmd.io/@OmniXRI-Jack/vMaker_EdgeAI_03_AIChip)
 * [MCU攜手NPU讓tinyML邁向新里程碑](https://omnixri.blogspot.com/2022/10/mcunputinyml.html)
@@ -24,9 +31,15 @@
 ### 2.3.2 USB加速棒
 ### 2.3.3 模組板卡
 ### 2.3.4 整合型裝置
+### 2.2.5 TinyML開發板
+延伸閱讀
+* [MCU攜手NPU讓tinyML邁向新里程碑](https://omnixri.blogspot.com/2022/10/mcunputinyml.html)
+* [有了TinyML加持MCU也能開始玩電腦視覺了](https://omnixri.blogspot.com/2022/12/tinymlmcu.html)
 
 ## 2.4 硬體選用評估
 ### 2.4.1 運算效能
+延伸閱讀
+* [AI晶片如何評比效能](http://omnixri.blogspot.com/2019/03/ai.html)
 ### 2.4.2 開發工具
 ### 2.4.3 應用情境
 ### 2.4.4 週邊擴展
