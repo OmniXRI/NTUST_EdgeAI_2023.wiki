@@ -53,6 +53,26 @@
 
 ### 3.3.3 影像標註工具
 
+【影像分類/物件偵測類】
+* [RectLabel（商業付費版）](https://rectlabel.com)
+* [LabelImg](https://github.com/tzutalin/labelImg)
+* [Labelme](https://github.com/wkentaro/labelme)
+* [Intel CVAT](https://github.com/openvinotoolkit/cvat)
+* [Intel CVAT線上版](https://cvat.org)
+* [OpenCV SuperAnnotate Desktop（部份免費）](https://opencv.org/superannotate-desktop)
+* [labelbox](https://github.com/Labelbox/Labelbox)
+* [Microsoft VoTT](https://github.com/microsoft/VoTT)
+* [VGG Image Annotator (VIA)](http://www.robots.ox.ac.uk/~vgg/software/via)
+
+【影像分割類】
+* [PixelAnnotationTool](https://github.com/abreheret/PixelAnnotationTool)
+* [superpixels-segmentation](https://github.com/Labelbox/superpixels-segmentation)
+* [semantic-segmentation-editor](https://github.com/Hitachi-Automotive-And-Industry-Lab/semantic-segmentation-editor)
+
+【OpenVINO CVAT教學影片】
+* [CVAT Computer Vision Annotation Tool | OpenVINO™ toolkit | Ep. 51 | Intel Software](https://www.youtube.com/watch?v=BKLyHOEACFw)
+* [CVAT Auto Annotation | OpenVINO™ toolkit | Ep. 52 | Intel Software](https://www.youtube.com/watch?v=jbqOa8DX7Jg)
+
 延伸閱讀
 * [【AI HUB專欄】如何建立精準標註的電腦視覺資料集](https://omnixri.blogspot.com/2020/10/ai-hub_16.html)
 
