@@ -31,3 +31,5 @@
 ## C. Intel DevCloud安裝與測試
 ## D. Google Colab進階使用
 ## E. Edge Impulse使用說明
+## F. Markdown使用說明
+* [NTUST_EdgeAI_08_Markdown](https://github.com/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch8_Appendix/NTUST_EdgeAI_08_Markdown.pdf)
