@@ -26,6 +26,25 @@
 
 ### 3.2.5 其它
 
+* [國網中心資料集平台](https://scidm.nchc.org.tw/)
+* [政府資料開放平台](https://data.gov.tw/)
+* [Kaggle Datasets](https://www.kaggle.com/datasets)
+* [Machine-Learning Datasets](https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research)
+* [Paper with Code – datasets](https://paperswithcode.com/datasets)
+* [Computer Vision Online – Datasets](https://computervisiononline.com/datasets)
+* [機器之心 SOTA模型─數據集](https://sota.jiqizhixin.com/datasets)
+* [Google Dataset Search – A search engine for datasets](https://datasetsearch.research.google.com/)
+* [IBM’s collection of datasets for enterprise applications](https://developer.ibm.com/exchanges/data/)
+* [Huggingface Datasets – A Python library for loading NLP datasets](https://github.com/huggingface/datasets)
+* [A large list organized by application domain](https://github.com/awesomedata/awesome-public-datasets)
+* [Computer Vision Datasets (a really large list)](https://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm)
+* [Datasetlist – Datasets by domain](https://www.datasetlist.com/)
+* [OpenML – A search engine for curated datasets and workflows](https://www.openml.org/search?type=data)
+* [Penn Machine Learning Benchmarks](https://github.com/EpistasisLab/pmlb/tree/master/datasets)
+* [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
+* [VisualDataDiscovery (for Computer Vision)](https://www.visualdata.io/discovery)
+* [Roboflow Public Datasets for computer vision](https://public.roboflow.com/)
+
 ## 3.3 資料集標註
 
 ### 3.3.1 影像標註類型
