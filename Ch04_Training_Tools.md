@@ -45,8 +45,13 @@ YOLO相關論文及連結：
 * 一般於Github中 \*.ipynb 名稱多半為 https://**github.com**/使用者名稱/專案名稱/blob/main/子目錄名稱/*.ipynb
 * 將其改成下列型式即可直接啟動運行 https://**colab.research.google.com/github**/使用者名稱/專案名稱/blob/main/子目錄名稱/*.ipynb
 
-
 ### 4.3.3 PyTorch & OpenCV
+
+OpenCV (Python) 參考範例：
+* [【課程簡報】20210326_東南資科_創新應用實務02_OpenCV初體驗](http://omnixri.blogspot.com/2021/03/2021032602opencv.html)
+* [【課程簡報】20210409_東南資科_創新應用實務03_OpenCV彩色影像處理](https://omnixri.blogspot.com/2021/04/2021040903opencv.html)
+* [東南資科_創新應用實務_OpenCV範例源碼](https://github.com/OmniXRI/tnu_opencv)
+
 ### 4.3.4 ONNX
 
 ## 4.4 影像分類範例
@@ -54,3 +59,16 @@ YOLO相關論文及連結：
 ### 4.4.2 自定義模型推論
 ### 4.4.3 模型儲存與還原
 ### 4.4.4 預訓練模型推論
+
+## 參考文獻
+* [A Survey of the Recent Architectures of Deep Convolutional Neural Networks](https://arxiv.org/abs/1901.06032)
+* [Benchmark Analysis of Representative Deep Neural Network Architectures](https://arxiv.org/abs/1810.00736)
+* [Deep Learning for Generic Object Detection: A Survey](https://arxiv.org/abs/1809.02165)
+* [A Survey on Deep Learning-based Architectures for Semantic Segmentation on 2D images](https://arxiv.org/abs/1912.10230)
+* [使用Google Colaboratory免費資源學AI，正是時候！](http://omnixri.blogspot.com/2018/06/makeraigoogle-colaboratoryai.html)
+* [利用「深度學習」模型進行影像二元分類_簡報分享](http://omnixri.blogspot.com/2018/07/ai.html)
+* [PyTorch Documentation](https://pytorch.org/docs/stable/index.html)
+* [OpenCV Online Documentation (4.4.0)](https://docs.opencv.org/4.4.0/)
+* [如何在樹莓派上用Python玩轉開源電腦視覺工具OpenCV](http://omnixri.blogspot.com/2020/09/20200905tcnpythonopencv.html)
+
+
