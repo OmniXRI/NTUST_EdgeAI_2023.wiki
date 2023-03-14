@@ -40,9 +40,9 @@ YOLO相關論文及連結：
 ### 4.3.1 Google Colab
 ### 4.3.2 Jupyter Notebook
 
-欲直接執行Github中 /*.ipynb 程式在Google Colab上的方式如下：
+欲直接執行Github中 \*.ipynb 程式在Google Colab上的方式如下：
 * 要先於瀏覽器中登錄Google帳號才使用Colab
-* 一般於Github中 /*.ipynb 名稱多半為 https://**github.com**/使用者名稱/專案名稱/blob/main/子目錄名稱/*.ipynb
+* 一般於Github中 \*.ipynb 名稱多半為 https://**github.com**/使用者名稱/專案名稱/blob/main/子目錄名稱/*.ipynb
 * 將其改成下列型式即可直接啟動運行 https://**colab.research.google.com/github**/使用者名稱/專案名稱/blob/main/子目錄名稱/*.ipynb
 
 
