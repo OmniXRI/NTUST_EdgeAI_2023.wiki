@@ -24,14 +24,14 @@
 ### 4.2.2 物件偵測
 
 YOLO相關論文及連結：  
-* [YOLOV1](https://pjreddie.com/media/files/papers/yolo_1.pdf)
-* [YOLOV2](https://pjreddie.com/media/files/papers/YOLO9000.pdf)
-* [YOLOV3](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
-* [YOLOV4](https://arxiv.org/pdf/2004.10934.pdf)
-* [YOLOV5](https://github.com/ultralytics/yoloV5)
-* [YOLOV6](https://github.com/meituan/YOLOv6)
-* [YOLOV7](https://arxiv.org/abs/2207.02696)
-* [YOLOV8](https://github.com/ultralytics/ultralytics)
+* [YOLOV1(CVPR 2016)](https://pjreddie.com/media/files/papers/yolo_1.pdf)
+* [YOLOV2(CVPR 2017)](https://pjreddie.com/media/files/papers/YOLO9000.pdf)
+* [YOLOV3(Arxiv 2018)](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
+* [YOLOV4(Arxiv 2020)](https://arxiv.org/pdf/2004.10934.pdf)
+* [YOLOV5(Ultralytics 2021)](https://github.com/ultralytics/yoloV5)
+* [YOLOV6(Meituan 2022)](https://github.com/meituan/YOLOv6)
+* [YOLOV7(Arxiv2022/CVPR2023)](https://arxiv.org/abs/2207.02696)
+* [YOLOV8(Ultralytics 2022)](https://github.com/ultralytics/ultralytics)
 
 ### 4.2.3 語義/實例分割
 ### 4.2.4 其它
