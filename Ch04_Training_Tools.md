@@ -59,10 +59,21 @@ OpenCV (Python) 參考範例：
 ### 4.3.4 ONNX
 
 ## 4.4 影像分類範例
+完整範例程式：https://github.com/OmniXRI/NTUST_Colab_PyTorch_Classification
+
 ### 4.4.1 自定義模型訓練
+Colab直接運行網址：
+https://colab.research.google.com/github/OmniXRI/NTUST_Colab_PyTorch_Classification/blob/main/20201218_PyTorch_Classification_training.ipynb
+
 ### 4.4.2 自定義模型推論
+Colab直接運行網址：
+https://colab.research.google.com/github/OmniXRI/NTUST_Colab_PyTorch_Classification/blob/main/20201218_PyTorch_Classification_Inference.ipynb
+
 ### 4.4.3 模型儲存與還原
+
 ### 4.4.4 預訓練模型推論
+Colab直接運行網址：
+https://colab.research.google.com/github/OmniXRI/NTUST_Colab_PyTorch_Classification/blob/main/20201218_PyTorch_Classification_Pretrained_Inference.ipynb
 
 ## 參考文獻
 * [A Survey of the Recent Architectures of Deep Convolutional Neural Networks](https://arxiv.org/abs/1901.06032)
