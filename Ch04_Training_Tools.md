@@ -53,7 +53,7 @@ OpenCV (Python) 參考範例：
 * [東南資科_創新應用實務_OpenCV範例源碼](https://github.com/OmniXRI/tnu_opencv)
 
 延伸閱讀：
-* [如何在Colab上顯示雲端硬碟(Google Drive)上的影像和視頻](https://omnixri.blogspot.com/2020/12/colabgoogle-drive.html)
+* [如何在Colab上顯示雲端硬碟(Google Drive)上的影像和視頻(含範例程式)](https://omnixri.blogspot.com/2020/12/colabgoogle-drive.html)
 * [OpenVINO與OpenCV搭配─幹電腦視覺的活一點都不累](https://omnixri.blogspot.com/2019/11/openvinoopencv.html)
 
 ### 4.3.4 ONNX
