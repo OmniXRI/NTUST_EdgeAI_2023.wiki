@@ -30,6 +30,18 @@
 ## B. Pi Pico實作練習
 ## C. Intel DevCloud安裝與測試
 ## D. Google Colab進階使用
+* [NTUST_EdgeAI_08_Colab進階應用](https://github.com/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch8_Appendix/NTUST_EdgeAI_08_Cloab%E9%80%B2%E9%9A%8E%E6%87%89%E7%94%A8.pdf)
+* [Google Colab官方說明文件](https://colab.research.google.com/)
+* [NTUST Edge AI Ch 4.3.1 Google Colab基本介紹](https://omnixri.blogspot.com/p/ntust-edge-ai-ch4-3.html)
+* [許哲豪，如何在Colab上顯示雲端硬碟(Google Drive)上的影像和視頻](https://omnixri.blogspot.com/2020/12/colabgoogle-drive.html)
+* [許哲豪，如何在Google Colab上使用本地端Webcam即時運行OpenCV自定義影像處理函式](https://omnixri.blogspot.com/2022/09/google-colabwebcamopencv.html)
 ## E. Edge Impulse使用說明
 ## F. Markdown使用說明
 * [NTUST_EdgeAI_08_Markdown](https://github.com/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch8_Appendix/NTUST_EdgeAI_08_Markdown.pdf)
+* [HackMD](https://hackmd.io)
+* [Typora](https://typora.io/)
+## G. Github & Mermaid
+* [NTUST_EdgeAI_08_Github_Mermaid](https://github.com/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch8_Appendix/NTUST_EdgeAI_08_Github_Mermaid.pdf)
+* [Github](https://github.com/)
+* [Mermaid](https://mermaid.js.org/)
+* [OmniXRI Github - Mermaid範例](https://github.com/OmniXRI/mermaid)
