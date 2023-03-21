@@ -9,7 +9,7 @@
 * [DevCup 2022 實作組入圍作品](https://makerpro.cc/intel-devcup/2022-popular-vote-for-practice-group/)  
 * [DevCup 2022 概念組入圍作品](https://makerpro.cc/intel-devcup/2022-popular-vote-for-experiment-group/)  
 * [Hackster.io - OpenVINO projects](https://www.hackster.io/search?q=openvino&i=projects&sort_by=most_recent)
-* [OpenVINO Projects](https://www.youtube.com/watch?v=eSK1csbAGUs&list=PLo_tFZGoEZulw8WjbZQqMr5kfkDTdYEgs)
+* [OpenVINO Projects (Youtube)](https://www.youtube.com/watch?v=eSK1csbAGUs&list=PLo_tFZGoEZulw8WjbZQqMr5kfkDTdYEgs)
 
 ### Nvidia Jetson AI相關創作
 
