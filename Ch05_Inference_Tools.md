@@ -36,5 +36,6 @@
 ### 5.4.4 顯示結果
 
 ## 參考文獻
+* [許哲豪，OpenVINO 2022大改版讓Edge AI玩出新花樣](https://omnixri.blogspot.com/2022/08/openvino-2022edge-ai.html)
 * [歐尼克斯實境互動工作室【系列發文】- OpenVINO系列](https://omnixri.blogspot.com/p/blog-page_19.html)
 * [Intel DevCup創意應用競賽(Youtube)](https://www.youtube.com/watch?v=6b91r5V3O9E&list=PLFvE_wi_SyGJgeRArDq3_Dq3esweFQ4ld)
