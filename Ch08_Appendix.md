@@ -37,6 +37,7 @@
     * [第一部曲：如何使用AI雲平台 － DevCloud？](https://youtu.be/_4yBlyeBjqk)
     * [第二部曲：有什麼預訓練模型（Pre-trained models）可加速開發？](https://youtu.be/MWJwVnZYHTE)
     * [第三部曲：【AI創意無法擋】10個OpenVNIO創意案例探討](https://youtu.be/Dq2M_RGM3dM)
+* [許哲豪，如何在Intel DevCloud中執行OpenVINO Notebooks範例](https://omnixri.blogspot.com/2023/03/intel-devcloudopenvino-notebooks.html)
 
 ## D. Google Colab進階使用
 * [NTUST_EdgeAI_08_Colab進階應用](https://github.com/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch8_Appendix/NTUST_EdgeAI_08_Cloab%E9%80%B2%E9%9A%8E%E6%87%89%E7%94%A8.pdf)
