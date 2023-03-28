@@ -27,7 +27,10 @@
 ## 參考文獻
 * [陽明交通大學電子工程學系張添烜老師，「深度學習的模型壓縮與加速」(YouTube)](https://www.youtube.com/watch?v=LlJQ_agQJyM&list=PLj6E8qlqmkFv3cCjjX2SA1D4FJ9fadDij)
 * [MIT Han Lab (韓松）,「TinyML and Efficient Deep Learning Computing | MIT 6.S965 Fall 2022」(Youtube)](https://www.youtube.com/watch?v=5HpLyZd1h0Q&list=PL80kAHvQbh-ocildRaxjjBy6MR1ZsNCU7)
+* [許哲豪，免費開源串流媒體分析工具Intel OpenVINO DL Streamer讓你也能成為智能影音分析大師](https://omnixri.blogspot.com/2022/10/intel-openvino-dl-streamer.html)
 * [許哲豪，【Intel OpenVINO™教學】GStreamer串流影片智能分析不再慢吞吞─看Intel OpenVINO DL Stream如何加速影片推論](http://omnixri.blogspot.com/2021/02/intel-openvinogstreamerintel-openvino.html)
 * [許哲豪，【Intel OpenVINO™教學】不用寫程式也能輕鬆上手AI模型分析、優化、佈署─DL Workbench圖形化介面工具簡介](https://omnixri.blogspot.com/2021/03/intel-openvinoaidl-workbench.html)
 * [許哲豪，【Intel OpenVINO™教學】小孩才作選擇，AI推論速度及準確度我全都要─OpenVINO Post-Training Optimization Tool簡介](http://omnixri.blogspot.com/2021/04/intel-openvinoaiopenvino-post-training.html)
 * [許哲豪，如何在Intel DevCloud中執行OpenVINO Notebooks範例](https://omnixri.blogspot.com/2023/03/intel-devcloudopenvino-notebooks.html)
+* [許哲豪，OpenVINO 2022大改版讓Edge AI玩出新花樣](https://omnixri.blogspot.com/2022/08/openvino-2022edge-ai.html)
+* [許哲豪，有了OpenVINO 2022 PrePostProcessor APIs影像推論就更有效率了](https://omnixri.blogspot.com/2022/08/openvino-2022-prepostprocessor-apis.html)
