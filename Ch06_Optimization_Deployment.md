@@ -3,6 +3,7 @@
 ## 6.1 模型訓練優化
 ### 6.1.1 損失函數
 ### 6.1.2 梯度下降
+* [10 Stochastic Gradient Descent Optimisation Algorithms + Cheatsheet](https://towardsdatascience.com/10-gradient-descent-optimisation-algorithms-86989510b5e9)
 ### 6.1.3 慣性動量
 ### 6.1.4 隨機丟棄
 
