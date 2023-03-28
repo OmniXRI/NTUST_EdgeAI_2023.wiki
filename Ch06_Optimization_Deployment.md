@@ -35,3 +35,4 @@
 * [許哲豪，如何在Intel DevCloud中執行OpenVINO Notebooks範例](https://omnixri.blogspot.com/2023/03/intel-devcloudopenvino-notebooks.html)
 * [許哲豪，OpenVINO 2022大改版讓Edge AI玩出新花樣](https://omnixri.blogspot.com/2022/08/openvino-2022edge-ai.html)
 * [許哲豪，有了OpenVINO 2022 PrePostProcessor APIs影像推論就更有效率了](https://omnixri.blogspot.com/2022/08/openvino-2022-prepostprocessor-apis.html)
+* [OmniXRI Github -Colab and DevCloud OpenVINO Samples](https://github.com/OmniXRI/Colab_DevCloud_OpenVINO_Samples)
