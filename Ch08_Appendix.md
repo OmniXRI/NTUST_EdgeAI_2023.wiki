@@ -26,7 +26,7 @@
     * [Arduino Nicla projects](https://blog.arduino.cc/category/nicla/)  
 * [Hackster.io projects](https://www.hackster.io/projects)  
     * [tinyml projects](https://www.hackster.io/search?q=tinyml&i=projects&sort_by=most_recent)  
-
+* [CAVEDU 教育團隊技術部落格 - TinyML](https://blog.cavedu.com/?s=tinyml)
 
 ## B. Pi Pico實作練習
 
