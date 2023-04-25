@@ -26,7 +26,8 @@ OpenVINO範例來源：
 
 [Github - OmniXRI / Yolov4-tiny_Colab_User_Datasets](https://github.com/OmniXRI/Yolov4-tiny_Colab_User_Datasets)  
 [Colab版使用Yolov4-tiny(darknet)對自定義資料集進行訓練及推論: yolov4-tiny_training_test.ipynb](https://colab.research.google.com/github/OmniXRI/Yolov4-tiny_Colab_User_Datasets/blob/main/yolov4_tiny_training_test.ipynb)  
-[許哲豪，如何以Google Colab及Yolov4-tiny來訓練自定義資料集─以狗臉、貓臉、人臉偵測為例](https://omnixri.blogspot.com/2021/05/google-colabyolov4-tiny.html)
+[許哲豪，如何以Google Colab及Yolov4-tiny來訓練自定義資料集─以狗臉、貓臉、人臉偵測為例](https://omnixri.blogspot.com/2021/05/google-colabyolov4-tiny.html)  
+
 [Github - WongKinYiu / yolov7](https://github.com/WongKinYiu/yolov7)  
 
 
