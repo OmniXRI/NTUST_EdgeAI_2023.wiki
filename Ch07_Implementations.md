@@ -30,7 +30,7 @@ OpenVINO範例來源：
 
 [Github - WongKinYiu / yolov7](https://github.com/WongKinYiu/yolov7)  
 
-延伸閱讀
+延伸閱讀  
 [Medium - 李謦伊的閱讀筆記 / Yolo v1~v7論文解說及實作](https://medium.com/ching-i/search?q=yolo)  
 
 
