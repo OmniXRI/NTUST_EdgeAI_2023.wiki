@@ -32,7 +32,7 @@ OpenVINO範例來源：
 
 延伸閱讀  
 [Medium - 李謦伊的閱讀筆記 / Yolo v1~v7論文解說及實作](https://medium.com/ching-i/search?q=yolo)  
-
+[Github - open-mmlab / mmrotate](https://github.com/open-mmlab/mmrotate)  
 
 ## 7.3 人臉辨識
 
