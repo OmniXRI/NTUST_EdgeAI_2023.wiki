@@ -32,7 +32,7 @@ OpenVINO範例來源：
 
 延伸閱讀  
 [Medium - 李謦伊的閱讀筆記 / Yolo v1~v7論文解說及實作](https://medium.com/ching-i/search?q=yolo)  
-[Github - open-mmlab / mmrotate](https://github.com/open-mmlab/mmrotate)  
+[Github - open-mmlab / mmrotate, 旋轉物件偵測](https://github.com/open-mmlab/mmrotate)  
 [DOTA: A Large-Scale Benchmark and Challenges for Object Detection in Aerial Images](https://captain-whu.github.io/DOTA/)
 
 ## 7.3 人臉辨識
