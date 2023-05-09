@@ -37,29 +37,29 @@ OpenVINO範例來源：
 
 ## 7.3 人臉辨識
 
-[許哲豪，【課程簡報】Edge AI社聚#1 身份辨識防疫技術交流 ─ Edge AI人臉辨識技術剖析](https://omnixri.blogspot.com/2021/02/edge-ai1-edge-ai.html)
-[許哲豪，【開箱測試】研華科技AI人臉辨識運算智能系統](https://omnixri.blogspot.com/2020/12/ai.html)
-[National Institute of Standards and Technology (NIST), Face Recognition Vendor Test (FRVT) Ongoing](https://www.nist.gov/programs-projects/face-recognition-vendor-test-frvt-ongoing)
+[許哲豪，【課程簡報】Edge AI社聚#1 身份辨識防疫技術交流 ─ Edge AI人臉辨識技術剖析](https://omnixri.blogspot.com/2021/02/edge-ai1-edge-ai.html)  
+[許哲豪，【開箱測試】研華科技AI人臉辨識運算智能系統](https://omnixri.blogspot.com/2020/12/ai.html)  
+[National Institute of Standards and Technology (NIST), Face Recognition Vendor Test (FRVT) Ongoing](https://www.nist.gov/programs-projects/face-recognition-vendor-test-frvt-ongoing)  
 
 ## 7.4 影像分割
 
-[Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#semantic-segmentation-models)
-[Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#instance-segmentation-models)
-[Intel OpenVINO - Open Model Zoo - public Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#segmentation-models)
-[Intel OpenVINO - Open Model Zoo - public Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#instance-segmentation-models)
-[Intel OpenVINO - Open Model Zoo - public Pre-Trained - 3D Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#d-semantic-segmentation-models)
+[Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#semantic-segmentation-models)  
+[Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#instance-segmentation-models)  
+[Intel OpenVINO - Open Model Zoo - public Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#segmentation-models)  
+[Intel OpenVINO - Open Model Zoo - public Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#instance-segmentation-models)  
+[Intel OpenVINO - Open Model Zoo - public Pre-Trained - 3D Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#d-semantic-segmentation-models)  
 [Intel OpenVINO - Open Model Zoo - demos - Image Segmentation Python* Demo](https://docs.openvino.ai/latest/omz_demos_segmentation_demo_python.html)
-[Intel OpenVINO - Open Model Zoo - demos - Instance Segmentation Python* Demo](https://docs.openvino.ai/latest/omz_demos_instance_segmentation_demo_python.html)
-[Intel OpenVINO - notebooks documentation - Hello Image Segmentation](https://docs.openvino.ai/latest/notebooks/003-hello-segmentation-with-output.html)
-[Intel OpenVINO - notebooks documentation - Convert and Optimize YOLOv8 with OpenVINO (內含物件偵測和實例分割)](https://docs.openvino.ai/latest/notebooks/230-yolov8-optimization-with-output.html)
-[Intel OpenVINO - notebooks documentation - Object masks from prompts with SAM and OpenVINO](https://docs.openvino.ai/latest/notebooks/237-segment-anything-with-output.html)
+[Intel OpenVINO - Open Model Zoo - demos - Instance Segmentation Python* Demo](https://docs.openvino.ai/latest/omz_demos_instance_segmentation_demo_python.html)  
+[Intel OpenVINO - notebooks documentation - Hello Image Segmentation](https://docs.openvino.ai/latest/notebooks/003-hello-segmentation-with-output.html)  
+[Intel OpenVINO - notebooks documentation - Convert and Optimize YOLOv8 with OpenVINO (內含物件偵測和實例分割)](https://docs.openvino.ai/latest/notebooks/230-yolov8-optimization-with-output.html)  
+[Intel OpenVINO - notebooks documentation - Object masks from prompts with SAM and OpenVINO](https://docs.openvino.ai/latest/notebooks/237-segment-anything-with-output.html)  
 
-延伸閱讀
-[許哲豪，【AI HUB專欄】如何建立精準標註的電腦視覺資料集](https://omnixri.blogspot.com/2020/10/ai-hub_16.html)
-[許哲豪，【OpenVINO™教學】土炮影像實例分割型智慧監控系統](https://omnixri.blogspot.com/2019/09/openvino.html)
-[Shervin Minaee etc., Image Segmentation Using Deep Learning: A Survey](https://arxiv.org/abs/2001.05566)
-[Abdul Mueed Hafiz etc., A Survey on Instance Segmentation: State of the art](https://arxiv.org/abs/2007.00047)
-[武卓，AI分割一切：用OpenVINO加速Meta SAM大模型](https://makerpro.cc/2023/05/openvino-accelerated-meta-segment-anything-model/)
+延伸閱讀  
+[許哲豪，【AI HUB專欄】如何建立精準標註的電腦視覺資料集](https://omnixri.blogspot.com/2020/10/ai-hub_16.html)  
+[許哲豪，【OpenVINO™教學】土炮影像實例分割型智慧監控系統](https://omnixri.blogspot.com/2019/09/openvino.html)  
+[Shervin Minaee etc., Image Segmentation Using Deep Learning: A Survey](https://arxiv.org/abs/2001.05566)  
+[Abdul Mueed Hafiz etc., A Survey on Instance Segmentation: State of the art](https://arxiv.org/abs/2007.00047)  
+[武卓，AI分割一切：用OpenVINO加速Meta SAM大模型](https://makerpro.cc/2023/05/openvino-accelerated-meta-segment-anything-model/)  
 
 ## 7.5 姿態估測
 
