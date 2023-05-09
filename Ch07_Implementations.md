@@ -45,11 +45,14 @@ OpenVINO範例來源：
 
 [Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#semantic-segmentation-models)  
 [Intel OpenVINO - Open Model Zoo - Intel's Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#instance-segmentation-models)  
+
 [Intel OpenVINO - Open Model Zoo - public Pre-Trained - Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#segmentation-models)  
 [Intel OpenVINO - Open Model Zoo - public Pre-Trained - Instance Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#instance-segmentation-models)  
 [Intel OpenVINO - Open Model Zoo - public Pre-Trained - 3D Semantic Segmentation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#d-semantic-segmentation-models)  
+
 [Intel OpenVINO - Open Model Zoo - demos - Image Segmentation Python* Demo](https://docs.openvino.ai/latest/omz_demos_segmentation_demo_python.html)
 [Intel OpenVINO - Open Model Zoo - demos - Instance Segmentation Python* Demo](https://docs.openvino.ai/latest/omz_demos_instance_segmentation_demo_python.html)  
+
 [Intel OpenVINO - notebooks documentation - Hello Image Segmentation](https://docs.openvino.ai/latest/notebooks/003-hello-segmentation-with-output.html)  
 [Intel OpenVINO - notebooks documentation - Convert and Optimize YOLOv8 with OpenVINO (內含物件偵測和實例分割)](https://docs.openvino.ai/latest/notebooks/230-yolov8-optimization-with-output.html)  
 [Intel OpenVINO - notebooks documentation - Object masks from prompts with SAM and OpenVINO](https://docs.openvino.ai/latest/notebooks/237-segment-anything-with-output.html)  
