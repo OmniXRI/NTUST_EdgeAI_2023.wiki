@@ -55,6 +55,7 @@ OpenVINO範例來源：
 
 [Intel OpenVINO - notebooks documentation - Hello Image Segmentation](https://docs.openvino.ai/latest/notebooks/003-hello-segmentation-with-output.html)  
 [Intel OpenVINO - notebooks documentation - Convert and Optimize YOLOv8 with OpenVINO (內含物件偵測和實例分割)](https://docs.openvino.ai/latest/notebooks/230-yolov8-optimization-with-output.html)  
+[Intel OpenVINO - notebooks documentation - Image Background Removal with U^2-Net and OpenVINO](https://docs.openvino.ai/latest/notebooks/205-vision-background-removal-with-output.html)  
 [Intel OpenVINO - notebooks documentation - Object masks from prompts with SAM and OpenVINO](https://docs.openvino.ai/latest/notebooks/237-segment-anything-with-output.html)  
 
 延伸閱讀  
