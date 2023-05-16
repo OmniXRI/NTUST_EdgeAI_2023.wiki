@@ -67,6 +67,11 @@ OpenVINO範例來源：
 
 ## 7.5 姿態估測
 
+* [OpenVINO 姿態估測Colab範例](https://colab.research.google.com/github/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch7_Implementations/Ch7-5_Pose_Estimation/Ch7-5-1_Openvino_Pose_Estimation/OpenVINO_Pose_Estimation_on_Colab.ipynb)
+* [MediaPipe 浮空手勢播放簡報Github源碼](https://github.com/OmniXRI/PPT_Gesture_Demo)
+* [CMU OpenPose官網](https://github.com/CMU-Perceptual-Computing-Lab/openpose)
+* [Google MediaPipe官網](https://developers.google.com/mediapipe)
+
 ## 7.6 喚醒詞辨識
 
 ## 7.7 運動手勢辨識
