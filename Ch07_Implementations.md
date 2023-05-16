@@ -68,33 +68,31 @@ OpenVINO範例來源：
 ## 7.5 姿態估測
 
 OpenVINO 範例：  
-* [Live Human Pose Estimation with OpenVINO](https://docs.openvino.ai/latest/notebooks/402-pose-estimation-with-output.html)
-* [Human Action Recognition with OpenVINO](https://docs.openvino.ai/latest/notebooks/403-action-recognition-webcam-with-output.html)
-* [OpenVINO Intel's Pre-Trained Models - Human Pose Estimation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#human-pose-estimation-models)
-* [OpenVINO Public Pre-Trained Models - Human Pose Estimation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#human-pose-estimation-models)
+[Live Human Pose Estimation with OpenVINO](https://docs.openvino.ai/latest/notebooks/402-pose-estimation-with-output.html)  
+[Human Action Recognition with OpenVINO](https://docs.openvino.ai/latest/notebooks/403-action-recognition-webcam-with-output.html)  
+[OpenVINO Intel's Pre-Trained Models - Human Pose Estimation Models](https://docs.openvino.ai/latest/omz_models_group_intel.html#human-pose-estimation-models)  
+[OpenVINO Public Pre-Trained Models - Human Pose Estimation Models](https://docs.openvino.ai/latest/omz_models_group_public.html#human-pose-estimation-models)  
 
 MediaPipe 官方Colab範例：  
-* [物件偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/object_detection/python/object_detector.ipynb)
-* [影像分類](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_classification/python/image_classifier.ipynb)
-* [影像分割](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_segmentation/python/image_segmentation.ipynb)
-* [互動式分割](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/interactive_segmentation/python/interactive_segmenter.ipynb)
-* [手勢辨識](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/gesture_recognizer/python/gesture_recognizer.ipynb)
-* [手部特徵點偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/hand_landmarker/python/hand_landmarker.ipynb)
-* [影像相似度](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_embedder/python/image_embedder.ipynb)
-* [人臉偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_detector/python/face_detector.ipynb)
-* [臉部特徵點](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Face_Landmarker.ipynb)
-* [姿態特徵點](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/pose_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Pose_Landmarker.ipynb)
-* []()
-* []()
-* []()
-* []()
-* []()
+[物件偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/object_detection/python/object_detector.ipynb)  
+[影像分類](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_classification/python/image_classifier.ipynb)  
+[影像分割](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_segmentation/python/image_segmentation.ipynb)  
+[互動式分割](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/interactive_segmentation/python/interactive_segmenter.ipynb)  
+[手勢辨識](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/gesture_recognizer/python/gesture_recognizer.ipynb)  
+[手部特徵點偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/hand_landmarker/python/hand_landmarker.ipynb)  
+[影像相似度](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/image_embedder/python/image_embedder.ipynb)  
+[人臉偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_detector/python/face_detector.ipynb)  
+[臉部特徵點](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/face_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Face_Landmarker.ipynb)  
+[姿態特徵點](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/pose_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Pose_Landmarker.ipynb)  
+[文字分類](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/text_classification/python/text_classifier.ipynb)  
+[文字相似度](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/text_embedder/python/text_embedder.ipynb)  
+[語系偵測](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/language_detector/python/%5BMediaPipe_Python_Tasks%5D_Language_Detector.ipynb)  
+[聲音辨識](https://colab.research.google.com/github/googlesamples/mediapipe/blob/main/examples/audio_classifier/python/audio_classification.ipynb)  
 
-
-* [OpenVINO 姿態估測Colab範例](https://colab.research.google.com/github/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch7_Implementations/Ch7-5_Pose_Estimation/Ch7-5-1_Openvino_Pose_Estimation/OpenVINO_Pose_Estimation_on_Colab.ipynb)
-* [MediaPipe 浮空手勢播放簡報Github源碼](https://github.com/OmniXRI/PPT_Gesture_Demo)
-* [CMU OpenPose官網](https://github.com/CMU-Perceptual-Computing-Lab/openpose)
-* [Google MediaPipe官網](https://developers.google.com/mediapipe)
+[OpenVINO 姿態估測Colab範例](https://colab.research.google.com/github/OmniXRI/NTUST_EdgeAI_2023/blob/main/Ch7_Implementations/Ch7-5_Pose_Estimation/Ch7-5-1_Openvino_Pose_Estimation/OpenVINO_Pose_Estimation_on_Colab.ipynb)  
+[MediaPipe 浮空手勢播放簡報Github源碼](https://github.com/OmniXRI/PPT_Gesture_Demo)  
+[CMU OpenPose官網](https://github.com/CMU-Perceptual-Computing-Lab/openpose)  
+[Google MediaPipe官網](https://developers.google.com/mediapipe)  
 
 ## 7.6 喚醒詞辨識
 
