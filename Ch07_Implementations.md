@@ -96,6 +96,26 @@ MediaPipe 官方Colab範例：
 
 ## 7.6 喚醒詞辨識
 
+[tinyML基金會](https://www.tinyml.org/)  
+[tinyML Youtube](https://www.youtube.com/@tinyML/videos)  
+
+[Experiments with Google](https://experiments.withgoogle.com/)
+[Hackster.io TinyML Projects](https://www.hackster.io/search?i=projects&q=tinyml)
+[Arduino TinyML Projets](https://blog.arduino.cc/category/arduino/nano-33-ble-sense/)
+[TinyML案例分享](https://hackmd.io/@OmniXRI-Jack/tinyML_porjects)
+
+[Edge Impulse Document](https://docs.edgeimpulse.com/docs)  
+[Edge Impulse Experts](https://docs.edgeimpulse.com/experts/)  
+[Edge Impulse Youtube](https://www.youtube.com/@EdgeImpulse/videos)
+
+[Seeed Studio, Xiao nRF52840 (Sense)](https://wiki.seeedstudio.com/XIAO_BLE)  
+
+[許哲豪，爭什麼，把AI和MCU摻在一起做tinyML就對了！](https://omnixri.blogspot.com/2021/10/ithome-2021-13-arm-platforms-aimcutinyml.html)  
+[許哲豪，AIoT與tinyML生態系國際發展趨勢與國產IC未來方向](https://omnixri.blogspot.com/2022/11/20221110icaiottinyml-ic.html)  
+[許哲豪，MCU攜手NPU讓tinyML邁向新里程碑](https://omnixri.blogspot.com/2022/10/mcunputinyml.html)  
+[許哲豪，有了TinyML加持MCU也能開始玩電腦視覺了](https://omnixri.blogspot.com/2022/12/tinymlmcu.html)  
+[許哲豪，TinyML(MCU AI)系列發文](https://hackmd.io/@OmniXRI-Jack/series_articles#TinyMLMCU-AI%E7%B3%BB%E5%88%97)  
+
 ## 7.7 運動手勢辨識
 
 ## 參考文獻
