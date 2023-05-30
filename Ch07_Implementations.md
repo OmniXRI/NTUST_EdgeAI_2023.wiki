@@ -120,8 +120,18 @@ MediaPipe 官方Colab範例：
 
 [Xiao nRF52840 Sense IMU實驗完整說明](https://hackmd.io/@OmniXRI-Jack/xiao_nRF52840_sense_IMU)  
 
+[Seeed Studio XIAO nRF52840 Sense Edge Impulse Getting Started](https://wiki.seeedstudio.com/XIAOEI/)  
+[The 6-Axis IMU Usage on Seeed Studio XIAO nRF52840 Sense](https://wiki.seeedstudio.com/XIAO-BLE-Sense-IMU-Usage/)  
+
+[Edge Impulse - Continuous motion recognition](https://docs.edgeimpulse.com/docs/tutorials/continuous-motion-recognition)  
+
 Xiao nRF52840 Sense 相關範例：[Hackster.io Xaio nRF52840 Sense + Edge Impulse Studio Projects](https://www.hackster.io/search?q=XIAO%20nRF52840%20Sense%20Edge%20Impulse&i=projects)  
 
+延伸閱讀：
+[許哲豪，爭什麼，把AI和MCU摻在一起做tinyML就對了！](https://omnixri.blogspot.com/2021/10/ithome-2021-13-arm-platforms-aimcutinyml.html)  
+[Edge Impulse Document](https://docs.edgeimpulse.com/docs/)  
+[Edge Impulse EON Tuner](https://docs.edgeimpulse.com/docs/edge-impulse-studio/eon-tuner)  
+[介紹AutoML相關的知識及演算法(Youtube)](https://youtu.be/qvX7tr6TaPo)
 
 ## 參考文獻
 
