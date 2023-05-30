@@ -118,6 +118,11 @@ MediaPipe 官方Colab範例：
 
 ## 7.7 運動手勢辨識
 
+[Xiao nRF52840 Sense IMU實驗完整說明](https://hackmd.io/@OmniXRI-Jack/xiao_nRF52840_sense_IMU)  
+
+Xiao nRF52840 Sense 相關範例：[Hackster.io Xaio nRF52840 Sense + Edge Impulse Studio Projects](https://www.hackster.io/search?q=XIAO%20nRF52840%20Sense%20Edge%20Impulse&i=projects)  
+
+
 ## 參考文獻
 
 
